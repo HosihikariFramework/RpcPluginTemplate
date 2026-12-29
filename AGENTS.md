@@ -8,7 +8,8 @@ Kotlin/JVM packages that speak line-delimited JSON-RPC 2.0 over stdio.
 - `node-typescript/` — Node.js package, protocol definition copy, build output, pack script.
 - `python/` — Python package, protocol definition copy, pack script.
 - `kotlin/` — Kotlin/JVM package, protocol definition copy, build script, pack script.
-- `.github/handshake.py` — loads each package through RpcLoader and checks the hello handshake.
+- `.github/handshake.py` — sends the hello handshake directly to each package's protocol binding
+  and checks the response.
 - `.github/workflows/verify.yml` — manifest, protocol-drift, build, and handshake checks.
 
 ## Build and verify
